@@ -7,7 +7,7 @@
   "original": {
     "sha1": "49b3f94fd3854f1443281d886971ec38cd704402"
   },
-  "status": "in-progress",
+  "status": "playable",
   "targets": ["Windows"],
   "toolchain": "Pcrecomp",
   "approach": "Translates the 16-bit DOS executable to C and builds it with a DOS/BIOS runtime and an SDL2 front end."
