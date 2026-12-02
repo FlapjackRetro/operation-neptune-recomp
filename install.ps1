@@ -58,12 +58,14 @@ Msh "cd '$r' && PCRECOMP_HOME='$r/.pcrecomp' sh tools/build_all.sh '$e' '$d'"
 
 # 6. launcher
 $play = Join-Path $root "play.bat"
+# A final backslash escapes the closing quote when Windows parses nep.exe's arguments.
+$launchDir = Join-Path $GameDir '.'
 @"
 @echo off
 rem Launches the recompiled Operation Neptune. Set NEP_AUDIO=speaker below for PC-speaker sound.
 set PATH=$Msys\mingw64\bin;%PATH%
 set NEP_VGA=1
-"%~dp0build\nep.exe" "$exe" "$GameDir" %*
+"%~dp0build\nep.exe" "$exe" "$launchDir" %*
 "@ | Set-Content -Encoding ASCII $play
 Write-Host ""
 Write-Host "Done. Run play.bat to start the game." -ForegroundColor Green
