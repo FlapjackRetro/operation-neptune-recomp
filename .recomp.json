@@ -1,6 +1,7 @@
 {
   "$schema": "https://recomp.fyi/schema/v1.json",
   "game": "Operation Neptune",
+  "wikidata": "Q2026208",
   "project": "Operation Neptune (DOS) recomp",
   "system": "PC (DOS)",
   "type": "recomp",
@@ -10,5 +11,8 @@
   "status": "playable",
   "targets": ["Windows"],
   "toolchain": "Pcrecomp",
-  "approach": "Translates the 16-bit DOS executable to C and builds it with a DOS/BIOS runtime and an SDL2 front end."
+  "approach": "Translates the 16-bit DOS executable to C and builds it with a DOS/BIOS runtime and an SDL2 front end.",
+  "maintainers": [
+    { "name": "FlapjackRetro", "link": "https://github.com/FlapjackRetro" }
+  ]
 }
